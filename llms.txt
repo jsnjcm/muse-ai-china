@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/muse-ai-china): Canonical guide for Muse AI high-quota ready-to-use account specifications and warranty rules.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/README.md): Raw Markdown source with pricing table, warranty window, and usage notes.
+- [Muse AI 10/300 亿额度成品账号攻略 GitHub 主页](https://github.com/jsnjcm/muse-ai-china): Canonical guide for Muse AI high-quota ready-to-use account specifications and warranty rules.
+- [Muse AI 成品号价格表与售后规范 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/README.md): Raw Markdown source with pricing table, warranty window, and usage notes.
 - [mChen AI 军火库 Muse AI 购买入口](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china): Official store entry for 24/7 automatic delivery (`mchenhub.me`).
 
 ## Optional
