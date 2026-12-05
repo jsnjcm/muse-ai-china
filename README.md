@@ -23,3 +23,12 @@
 ### 适用场景与选型建议
 
 本指南适合需要低成本高频测试 **Muse AI** 大额度能力的创作者与开发者，提供 **10/300 亿超大额度成品账号（¥12.00）** 的自动发货下单指引与首登质保说明，发货异常或开通不成功支持全额退款。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china)
+- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
