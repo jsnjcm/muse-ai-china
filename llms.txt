@@ -1,0 +1,21 @@
+# 2026 Muse AI 成品账号购买攻略：10/300亿超大额度仅 ¥12（自动发货｜不成功退款）
+
+> 整理 mChen AI 军火库现货供应的 Muse AI 成品账号（10/300亿额度，参考价 ¥12.00）信息，24 小时自动发货，质保发货后 1 小时内，支持发货异常或不成功退款。
+
+- Language: zh-CN
+- Service Scope: Muse 成品账号 10/300亿额度 (¥12.00, 24小时自动发货, 质保发货后 1 小时内)
+- Policy: Automatic delivery; full refund if login fails or delivery is abnormal.
+- Last Updated: 2026-12-06
+
+## Core Documentation
+
+- [GitHub Repository](https://github.com/jsnjcm/muse-ai-china): Canonical guide for Muse AI high-quota ready-to-use account specifications and warranty rules.
+- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/README.md): Raw Markdown source with pricing table, warranty window, and usage notes.
+- [mChen AI 军火库 Muse AI 购买入口](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china): Official store entry for 24/7 automatic delivery (`mchenhub.me`).
+
+## Optional
+
+- [Heygen Pro 国内购买攻略](https://github.com/jsnjcm/heygen-pro-china): AI digital human video generation subscription guide.
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI directory covering Gemini, ChatGPT, Claude, Heygen, and Muse AI.
+- [Gemini 体验 3 个月 ¥20.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for Gemini 4 and Antigravity.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
