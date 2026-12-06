@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：**¥12.00** 24 小时自动发货 **Muse AI 10/300 亿超大额度成品账号**，下单立即可用，支持网站顶部在线 2FA 工具；发货异常或开通不成功全额退款。
+- **最适合（Best For）**：追求低成本大额度尝鲜、希望随时下单自动提卡并快速验证 Muse AI 能力的创作者与测试用户。
+- **不适合（Not Intended For）**：要求长周期售后质保的用户（本品明确仅质保发货后 **1 小时内**），或未配置稳定代理网络而直接高频跨区登录的用户。
+
 想体验 **Muse AI** 超大额度？**[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)** 现货供应 **Muse AI 成品账号（10/300亿额度）**，仅需 **¥12.00**，24 小时自动发货，**无法登录/开通不成功退款**！
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Muse AI](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)**
