@@ -1,5 +1,7 @@
 # 2026 Muse AI 成品账号购买攻略：10/300亿超大额度仅 ¥12（自动发货｜不成功退款）
 
+**本仓库整理 Muse AI 10/300 亿超大额度成品账号（¥12.00，24 小时自动发货）的购买规格与售后核验要点**，面向需要低成本高频测试 Muse AI 大额度的创作者与开发者，明确发货后 1 小时首登质保与异常退款条款。
+
 想体验 **Muse AI** 超大额度？**[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)** 现货供应 **Muse AI 成品账号（10/300亿额度）**，仅需 **¥12.00**，24 小时自动发货，**无法登录/开通不成功退款**！
 
 > 🛒 **快速直达**：👉 **[点击进入 mChen AI军火库（mchenhub.me）购买 Muse AI](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)**
