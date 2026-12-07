@@ -5,8 +5,8 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-07): Muse 成品账号 10/300亿额度 (¥21.00, 24小时自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if login fails or delivery is abnormal.
-- Last Updated: 2026-12-07
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
+- Last Updated: 2026-12-08
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
 
 ## Core Documentation
 
@@ -19,5 +19,5 @@
 
 - [Heygen Pro 国内购买攻略](https://github.com/jsnjcm/heygen-pro-china): AI digital human video generation subscription guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI directory covering Gemini, ChatGPT, Claude, Heygen, and Muse AI.
-- [Gemini 体验 3 个月 ¥20.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for Gemini 4 and Antigravity.
+- [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for Gemini 4 and Antigravity.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
