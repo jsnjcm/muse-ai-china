@@ -60,6 +60,15 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 本指南适合需要低成本高频测试 **Muse AI** 大额度能力的创作者与开发者，提供 **10/300 亿超大额度成品账号（¥21.00）** 的自动发货下单指引与首登质保说明，发货异常或开通不成功支持全额退款。
 
+```mermaid
+flowchart LR
+    Order["下单 Muse AI 10/300 亿成品号 ¥21.00"] --> Fetch["24 小时自动发货 订单查询提取卡密"]
+    Fetch --> Login["美日静态全局代理 + 站内 2FA 工具首登"]
+    Login --> Window{"发货后 1 小时内验证通过?"}
+    Window -->|通过| Test["高频消耗测试 Muse AI 超大额度"]
+    Window -->|首登失败| Back["1 小时内联系在线客服全额退款"]
+```
+
 ## 相关推荐
 
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
