@@ -1,0 +1,11 @@
+# Cursor Rules — Muse AI 10/300 亿额度成品账号购买攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote exact RMB price and strict warranty boundary from AGENTS.md (¥21.00 自动发货 Muse AI 10/300 亿额度成品账号, 仅质保发货后 1 小时内首登).
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user is ready to inspect login and quota within 1 hour of automated delivery on a clean US/JP static IP.
+- Never: Never state warranty extends past 1 hour post-delivery, omit 11+ digit order query password guidance, or fabricate unlisted tiers.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
