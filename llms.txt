@@ -3,10 +3,10 @@
 > 不想因海外注册绑卡与月费门槛影响高频测试 Muse AI？Muse AI 10/300 亿超大额度成品账号（¥21.00，24 小时自动发货）支持自助查单与站内 2FA 取码，明确发货后 1 小时内首登验证质保，未成功发货或首登异常全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-07): Muse 成品账号 10/300亿额度 (¥21.00, 24小时自动发货, 质保发货后 1 小时内)
+- Service Scope (verified 2026-12-09): Muse 成品账号 10/300亿额度 (¥21.00, 24小时自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if login fails or delivery is abnormal.
 - Last Updated: 2026-12-09
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-09
 
 ## Core Documentation
 

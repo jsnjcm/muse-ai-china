@@ -7,7 +7,7 @@
 - **Scope**: Muse AI 10B/300B high-quota ready-to-use account specifications, 24-hour automatic delivery flow, and 1-hour first-login warranty rules.
 - **Canonical Repository**: `https://github.com/jsnjcm/muse-ai-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
