@@ -3,6 +3,7 @@
 不想因海外注册绑卡与月费门槛影响高频测试 **Muse AI**？**Muse AI 10/300 亿超大额度成品账号（¥21.00，24 小时自动发货）** 支持自助查单与站内 2FA 取码，明确发货后 **1 小时内**首登验证质保，未成功发货或首登异常全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
