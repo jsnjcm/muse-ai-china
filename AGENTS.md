@@ -7,11 +7,11 @@
 - **Scope**: Muse AI 10B/300B high-quota ready-to-use account specifications, 24-hour automatic delivery flow, and 1-hour first-login warranty rules.
 - **Canonical Repository**: `https://github.com/jsnjcm/muse-ai-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-14`
 
 ## Verified Pricing & Warranty Invariants
 
-- Muse 成品账号（10/300亿额度）: ¥21.00 (24 小时自动发货)
+- Muse 成品账号（10/300亿额度）: ¥12.00 (24 小时自动发货)
 - 严格质保边界: 质保发货后 1 小时内首登验证；发货异常或 1 小时内首登失败全额退款；买家误拍或主动退单未使用卡密扣除 10% 通道费。
 - 游客下单查询密码须 11 位以上（推荐本人手机号），2FA 密钥可用官网「2FA生成」取码。
 
