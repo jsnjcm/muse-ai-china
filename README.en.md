@@ -25,7 +25,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Muse AI Account (10/300B Quota) | **¥12.00** | Auto-Delivery | Ultra-quota trial; 1-hour post-delivery first-login warranty; refund on delivery failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china) |
+| Muse AI Account (10/300B Quota) | **¥12.00** | Auto-Delivery | Ultra-quota trial; 1-hour post-delivery first-login warranty; refund on delivery failure | [Order Muse AI Account](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china) |
 
 ### Official USD Benchmarks & Savings
 
