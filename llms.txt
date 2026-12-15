@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): Muse 成品账号 10/300亿额度 (¥12.00, 24小时自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if login fails or delivery is abnormal.
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [Muse AI 10/300 亿额度成品账号攻略 GitHub 主页](https://github.com/jsnjcm/muse-ai-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [Muse AI 成品号价格表与售后规范 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库 Muse AI 购买入口](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
