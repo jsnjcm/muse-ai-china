@@ -1,7 +1,7 @@
 # 2026 Muse AI China Guide: 10/300B Ultra-Quota Account at ¥12.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/muse-ai-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/muse-ai-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/muse-ai-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
 
 Bypass international credit card barriers for high-quota **Muse AI** testing in China. Order a **Muse AI 10/300B Ultra-Quota Account for ¥12.00** via Alipay or WeChat Pay with **24/7 auto-delivery**, 11+ character guest order lookup, and in-site **2FA code generation**. Run `cdn-cgi/trace` to confirm a clean overseas static IP in an isolated Chrome profile and verify login immediately upon delivery. Coverage is strictly a **1-hour first-login warranty** (**100% full refund** on delivery or 1-hour first-login failure; **10%** fee on unused buyer-error returns).
@@ -36,7 +36,7 @@ Verified on 2026-12-17 on mchenhub.me, the Muse AI 10/300B Ultra-Quota Account i
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Compared on 2026-12-17 against Muse AI's $20–$100/month (~¥145–¥725/mo) overseas plans, the ¥12.00 auto-delivered 10/300B account cuts testing cost by ~98% via Alipay or WeChat while bypassing international credit card declines and overseas registration barriers for domestic creators and prompt engineers.
+Compared on 2026-12-17 against [Muse AI Official Pricing](https://muse.ai) ($20–$100/month ~¥145–¥725/mo overseas plans), the ¥12.00 auto-delivered 10/300B account cuts testing cost by ~98% via Alipay or WeChat while bypassing international credit card declines and overseas registration barriers for domestic creators and prompt engineers.
 
 - **Muse AI ($20–$100/mo)** vs. **¥12.00** instant-delivery account for low-risk evaluation.
 
