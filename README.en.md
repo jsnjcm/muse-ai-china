@@ -31,6 +31,7 @@ Verified on 2026-12-16 on mchenhub.me, the Muse AI 10/300B Ultra-Quota Account i
 | --- | --- | --- | --- | --- |
 | Muse AI Account (10/300B Quota) | **¥12.00** | Auto-Delivery | Ultra-quota trial; 1-hour post-delivery first-login warranty; refund on delivery failure | [Order Muse AI Account](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Compared on 2026-12-16 against Muse AI's $20–$100/month (~¥145–¥725/mo) overseas plans, the ¥12.00 auto-delivered 10/300B account cuts testing cost by ~98% via Alipay or WeChat while bypassing international credit card declines and overseas registration barriers for domestic creators and prompt engineers.
@@ -73,10 +74,12 @@ Activating your ¥12.00 Muse AI 10/300B Account takes three verified steps as of
 
 Verified on 2026-12-16, these two operational answers cover the strict 1-hour first-login refund and replacement window for ¥12.00 Muse AI accounts and explain why an 11+ character lookup password prevents automated scraping of 24/7 auto-delivered guest orders on `mchenhub.me` store.
 
+<a id="faq-1h-login-refund"></a>
 ### What happens if login fails within 1 hour of delivery?
 
 Verified on 2026-12-16, if credentials fail initial login within the strict 1-hour post-delivery window, submit order evidence to `mchenhub.me` support immediately for a replacement or 100% full refund with zero deductions. Claims submitted outside 1 hour cannot be covered under warranty.
 
+<a id="faq-guest-lookup-credential"></a>
 ### What lookup credential should guest buyers use?
 
 Verified on 2026-12-16, guest buyers must enter an 11+ character lookup password (such as your 11-digit mobile number) during Alipay or WeChat checkout so automated scrapers cannot guess weak order passwords and steal 24/7 auto-delivered Muse AI credentials or 2FA secrets.
