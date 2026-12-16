@@ -2,8 +2,8 @@
 
 不想因海外注册绑卡与高昂月费影响高频测试 **Muse AI**？**mChen AI 军火库（mchenhub.me）** 提供 **Muse AI 10/300 亿超大额度成品账号（¥12.00，24 小时自动发货）**，支持微信/支付宝购买、11 位以上查询密码自助查单与站内「2FA 生成」实时取码。下单前建议通过 `cdn-cgi/trace` 检查干净海外静态代理与独立 Chrome 配置，发货后请立即完成验号。售后边界明确为**发货后 1 小时内首登验证质保**——发货异常或 1 小时内首登失败 **100% 全额退款**，超时或买家错拍退未使用卡密扣除 **10%** 通道费。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/muse-ai-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/muse-ai-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/muse-ai-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/muse-ai-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>
