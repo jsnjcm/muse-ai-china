@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 Muse AI 成品账号购买攻略：10/300亿超大额度仅 ¥12（自动发货｜不成功退款）
+# GitHub Copilot Instructions — Muse AI 成品账号国内购买攻略：10/300亿超大额度仅 ¥12（2026 自动发货｜不成功退款）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
