@@ -146,7 +146,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **高频大额度实测**：适合需要以低试错成本批量跑通工作流或压测大额度调用的创作者与开发者。
 - **质保与首登窗口**：仅质保发货后 **1 小时内** 首登验证，发货异常或开通不成功 100% 全额退款。
 - **完整验号与防风控清单**：细致到号自检与 2FA 取码步骤请参阅 [Muse AI 成品账号 10/300 亿额度购买指南（muse-ai-account）](https://github.com/jsnjcm/muse-ai-account)。
-- **搭配数字人视频生成**：文案生成后可结合 [HeyGen Pro AI 数字人视频会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china) 输出多语言视频。
+- **搭配数字人视频生成**：文案生成后可结合 [HeyGen Pro AI 数字人视频会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china) 输出多语言视频。
 
 ```mermaid
 flowchart LR
