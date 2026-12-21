@@ -1,7 +1,7 @@
 # Muse AI China Guide: 10/300B Ultra-Quota Account at ¥12.00 (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T07:30:00+08:00`)
+> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`muse-ai-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Muse AI 10B/300B high-quota ready-to-use account specifications, 24-hour automatic delivery flow, and 1-hour first-login warranty rules. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china).
 
