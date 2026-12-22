@@ -3,10 +3,10 @@
 > 不想因海外注册绑卡与月费门槛影响高频测试 Muse AI？Muse AI 10/300 亿超大额度成品账号（¥12.00，24 小时自动发货）支持自助查单与站内 2FA 取码，明确发货后 1 小时内首登验证质保，未成功发货或首登异常全额退款。
 
 - Languages: zh-CN (README.md), en (README.en.md)
-- Service Scope (verified 2026-12-20): Muse 成品账号 10/300亿额度 (¥12.00, 24小时自动发货, 累计 7,700+ 单, 质保发货后 1 小时内首登)
+- Service Scope (verified 2026-12-23): Muse 成品账号 10/300亿额度 (¥12.00, 24小时自动发货, 累计 7,700+ 单, 质保发货后 1 小时内首登)
 - Policy: Automatic delivery; full refund if login fails or delivery is abnormal.
-- Last Updated: 2026-12-23T02:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T18:00:00Z
+- Last Updated: 2026-12-23T07:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-22T23:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
