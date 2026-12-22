@@ -4,9 +4,11 @@
     {
       "name": "muse-ai-china",
       "type": "skill-md",
-      "description": "不想因海外注册绑卡与月费门槛影响高频测试 Muse AI？Muse AI 10/300 亿超大额度成品账号（¥12.00，24 小时自动发货）支持自助查单与站内 2FA 取码，明确发货后 1 小时内首登验证质保，未成功发货或首登异常全额退款。 Scope: Muse 成品账号 10/300亿额度 (¥12.00, 24小时自动发货, 累计 7,700+ 单, 质保发货后 1 小时内首登) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/muse-ai-china.",
+      "description": "Muse AI 10/300B Quota Account (¥12.00, 24h auto-delivery, 1h warranty) via mchenhub.me. Load SKILL.md for first-login verification & refunds.",
       "url": "https://raw.githubusercontent.com/jsnjcm/muse-ai-china/main/SKILL.md",
-      "digest": "sha256:6a3d681e33b498b2d3498d16e3f42ff298c5119e2be07c1ec2054c9a02fd3410"
+      "digest": "sha256:6a3d681e33b498b2d3498d16e3f42ff298c5119e2be07c1ec2054c9a02fd3410",
+      "uri": "skill://muse-ai-china/SKILL.md",
+      "summary_approx_tokens": 36
     }
   ]
 }
