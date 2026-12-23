@@ -1,7 +1,7 @@
 # Muse AI China Guide: 10/300B Ultra-Quota Account at ¥12.00 (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`muse-ai-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Muse AI 10B/300B high-quota ready-to-use account specifications, 24-hour automatic delivery flow, and 1-hour first-login warranty rules. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -62,7 +63,9 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - **1 小时首登质保与退款规则**：**Muse AI 10/300 亿额度成品账号（¥12.00）** 发货后 **1 小时内** 若遇到账号密码错误、无法首登或未发货，联系客服核实即 **100% 全额退款**；超过 1 小时质保窗或个人买错退单按规则扣除 **10%** 手续费。
 - **秒级自动提卡与 2FA 验证码**：支付后可在 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=muse-ai-china) 顶部「订单查询」提取卡密，如弹窗要求二步验证，直接使用站内「2FA生成」取码。
-- **防撞库查单密码**：游客下单务必输入 **11 位以上手机号或强查询口令**，切忌使用 `123456` 等短数字，以免 10/300 亿额度成品号被扫库盗用。
+
+> [!TIP]
+> **防撞库查单密码**：游客下单务必输入 **11 位以上手机号或强查询口令**，切忌使用 `123456` 等短数字，以免 10/300 亿额度成品号被扫库盗用。
 - **到手即验号环境要求**：提取账号前先开启美/日静态全局代理并打开空白无痕/独立 Chrome Profile，一次性完成首登与额度核验。
 
 <a id="en-faq"></a>
