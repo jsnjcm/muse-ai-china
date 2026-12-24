@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/muse-ai-china",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Bilingual (zh-CN / en) guide for Muse AI 10/300B ultra-quota accounts at ¥12.00 (24/7 automated delivery via mchenhub.me) with 2FA TOTP lookup steps, static residential IP isolation, and 1-hour post-delivery first-login refund protection.",
   "url": "https://gitmcp.io/jsnjcm/muse-ai-china",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 16304,
-        "approx_tokens": 4076
+        "bytes": 16578,
+        "approx_tokens": 4145
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 31301,
-        "approx_tokens": 7826
+        "bytes": 31797,
+        "approx_tokens": 7950
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 34658,
-        "approx_tokens": 8665
+        "bytes": 35228,
+        "approx_tokens": 8807
       }
     ],
     "skills": {
